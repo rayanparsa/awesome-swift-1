@@ -405,6 +405,7 @@ A curated list of awesome Swift frameworks, libraries and software.
 * [danger/swift](https://github.com/danger/swift) - ⚠️ Stop saying "you forgot to …" in code review
 * [soto-project/soto](https://github.com/soto-project/soto) - Swift SDK for AWS that works on Linux, macOS and iOS
 * [watson-developer-cloud/swift-sdk](https://github.com/watson-developer-cloud/swift-sdk) - :iphone: The Watson Swift SDK enables developers to quickly add Watson Cognitive Computing services to their Swift applications.
+* [rayanparsa/vz](https://github.com/rayanparsa/vz) - Declarative Linux VM and network labs on macOS. One YAML file, built on Apple's Virtualization framework and vmnet. No QEMU, no Docker, no root.
 
 ## User Interface
 
